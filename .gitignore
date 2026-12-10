@@ -1,0 +1,16 @@
+# Fichiers de travail eNSP conservés localement
+/scr/
+/32999D51-CBB7-4567-B7A1-C35D69C6DED1/
+/3694A689-3454-45a8-9D5D-7EBE22D5C596/
+/7A78657D-C435-4198-A410-B4E87E5F4404/
+/A7DBA3AC-B2F1-4ca6-BF12-1975857D7062/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+*.log
+
+# Fichiers contenant des secrets
+.env
+*.pem
+*.key
